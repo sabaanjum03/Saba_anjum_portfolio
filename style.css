@@ -96,7 +96,7 @@ nav{
     flex-direction: row-reverse;
 }
 
-.sent{
+/* .sent{
     text-align: end;
     float: right;
     width: auto;
@@ -110,7 +110,28 @@ nav{
     padding: 10px;
     background-color: #005c4b;
     border-radius: 15px 15px 0px;
+} */
+
+.sent {
+    text-align: end;
+    float: right;
+    width: auto;
+    max-width: 78%;
+    box-sizing: border-box;
 }
+
+.green {
+    margin: 5px;
+    text-align: start;
+    width: auto;
+    max-width: 100%;
+    padding: 12px;
+    background-color: #005c4b;
+    border-radius: 15px 15px 0px 15px;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+}
+
 
 #sentlabel{
     color: #94bab3;
@@ -127,7 +148,7 @@ nav{
 
 }
 
-
+/* 
 .grey{
     max-width: 45%;
     margin: 5px;
@@ -136,7 +157,21 @@ nav{
     padding: 10px;
     background-color: #202c33;
     border-radius: 0px 15px 15px;
+} */
+
+.grey {
+    max-width: 78%;
+    width: fit-content;
+    margin: 5px;
+    text-align: start;
+    padding: 12px;
+    background-color: #202c33;
+    border-radius: 0px 15px 15px 15px;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
 }
+
+
 
 .grey .mapview{
     margin: auto;
@@ -171,12 +206,25 @@ nav{
 
 
 /* resume thumbnail in received class*/
-.resumeThumbnail{
+/* .resumeThumbnail{
     width: 100%;
     border-radius: 10px 10px 0px 0px;
+} */
+
+.resumeCard {
+    width: 100%;
+    min-width: 0;
 }
 
-.downloadSpace{
+.resumeThumbnail {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px 10px 0 0;
+}
+
+/* .downloadSpace{
     background-color: #1d282f;
     display: flex;
     width: 100%;
@@ -184,14 +232,123 @@ nav{
 .downloadSpace .pdfname{
     display: flex;
     width: 100%;
+} */
+
+/* Download section */
+.downloadSpace {
+    background-color: #1d282f;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 0 0 10px 10px;
 }
-.pdfname label{
+
+.downloadSpace .pdfname {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    min-width: 0;
+}
+
+/* .pdfname label{
     margin: auto 0px;
+} */
+
+.pdfname img {
+    width: 25px;
+    height: auto;
+    flex-shrink: 0;
 }
-.downloadSpace img{
+
+.pdfname label {
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font-size: 13px;
+}
+
+/* .downloadSpace img{
     width: 30px;
     cursor: pointer;
     margin: 5px;
+} */
+.downloadLink {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #35444d;
+}
+
+.downloadSpace img.download {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    cursor: pointer;
+}
+
+/* Better message timestamps */
+.dateLabel,
+#sentlabel {
+    display: block;
+    text-align: end;
+    font-size: 10px;
+    margin-top: 4px;
+    color: #94bab3;
+}
+
+@media screen and (max-width: 600px) {
+
+    .sent {
+        max-width: 85%;
+    }
+
+    .grey {
+        max-width: 85%;
+    }
+
+    .grey:has(.resumeCard) {
+        width: 85%;
+    }
+
+    .green {
+        padding: 10px;
+    }
+
+    .downloadSpace {
+        padding: 7px;
+        gap: 5px;
+    }
+
+    .pdfname label {
+        font-size: 12px;
+    }
+}
+
+/* Desktop */
+@media screen and (min-width: 1024px) {
+
+    .sent {
+        max-width: 75%;
+    }
+
+    .grey {
+        max-width: 75%;
+    }
+
+    .grey:has(.resumeCard) {
+        width: 420px;
+    }
 }
 
 /* this css is used for embedded html in messages */

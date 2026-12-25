@@ -1,7 +1,29 @@
 
 var audio = new Audio('sentmessage.mp3');
 var contactString = "<div class='social'> <a target='_blank' href='tel:+917222919601'> <div class='socialItem' id='call'><img class='socialItemI' src='phone.svg'/><label class='number'>7222919601</label></div> </a> <a href='mailto:sabaanjum9880@gmail.com'> <div class='socialItem'><img class='socialItemI' src='gmail.svg' alt=''></div> </a> <a target='_blank' href='https://github.com/sabaanjum03'> <div class='socialItem'><img class='socialItemI' src='github.svg' alt=''></div> </a> <a target='_blank' href='https://wa.me/7222919601'> <div class='socialItem'><img class='socialItemI' src='whatsapp.svg' alt=''></div> </a> </div>";
-var resumeString = "<img src='resumeThumbnail.png' class='resumeThumbnail'><div class='downloadSpace'><div class='pdfname'><img src='pdf.png'><label>saba_anjum_cv.pdf</label></div><a href='saba_anjum_cv.pdf' download='saba_anjum_cv.pdf'><img class='download' src='downloadIcon.svg'></a></div>";
+// var resumeString = "<img src='resumeThumbnail.png' class='resumeThumbnail'><div class='downloadSpace'><div class='pdfname'><img src='pdf.png'><label>saba_anjum_cv.pdf</label></div><a href='saba_anjum_cv.pdf' download='saba_anjum_cv.pdf'><img class='download' src='downloadIcon.svg'></a></div>";
+
+var resumeString = `
+<div class="resumeCard">
+    <img src="resumeThumbnail.png" class="resumeThumbnail" alt="Resume preview">
+
+    <div class="downloadSpace">
+        <div class="pdfname">
+            <img src="pdf.png" alt="PDF">
+            <label title="saba_anjum_cv.pdf">saba_anjum_cv.pdf</label>
+        </div>
+
+        <a href="saba_anjum_cv.pdf"
+           download="saba_anjum_cv.pdf"
+           class="downloadLink"
+           aria-label="Download resume">
+            <img class="download" src="downloadIcon.svg" alt="Download">
+        </a>
+    </div>
+</div>
+`;
+
+
 var addressString = "<div class='mapview'><iframe src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.037368091177!2d81.3392658!3d21.1685561!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a28ddd60354f7d9%3A0x2d2ba91f9aa620b!2sBhilai%2C%20Chhattisgarh%2C%20India!5e0!3m2!1sen!2sus!4v1695042358987!5m2!1sen!2sus' class='map' allowfullscreen='' loading='lazy' referrerpolicy='no-referrer-when-downgrade'></iframe></div><label class='add'><address>B.S.P Market Shop no. 14<br>Maroda Sector<br>Bhilai, Chhattisgarh, INDIA 490006</address>";
 
 ;
